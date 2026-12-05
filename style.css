@@ -1,40 +1,23 @@
-/* Compact Logo & Symbol Framing */
-.logo {
+/* Compact Circular Profile Picture Next to Name */
+.profile-row {
   display: flex;
   align-items: center;
-  gap: 0.45rem;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
 }
 
-.nav-symbol {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 1px solid var(--accent);
+.profile-row h1 {
+  margin-bottom: 0;
 }
 
-.hero-symbol {
-  width: 60px;
-  height: 60px;
+.profile-pic {
+  width: 56px;
+  height: 56px;
+  max-width: 56px;
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid var(--accent);
-  display: block;
-  margin: 0 auto 1rem;
-  box-shadow: 0 2px 12px rgba(56, 189, 248, 0.2);
-}
-
-.card-header {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 0.75rem;
-}
-
-.project-logo {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  object-fit: cover;
-  border: 1px solid var(--border);
+  flex-shrink: 0;
 }

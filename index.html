@@ -4,12 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RK Official | Ranjithkumar V</title>
+  <!-- Browser Tab & Mobile Home Screen Icon -->
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="shortcut icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="apple-touch-icon" href="logo.jpg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header>
     <nav class="navbar">
-      <div class="logo">RK Official</div>
+      <div class="logo">
+        <img src="logo.jpg" alt="RK Symbol" class="nav-symbol" />
+        <span>RK Official</span>
+      </div>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -23,6 +30,7 @@
   <main>
     <!-- Hero Section -->
     <section class="hero">
+      <img src="logo.jpg" alt="RK Official Logo" class="hero-symbol" />
       <span class="badge">BE Computer Science & Engineering</span>
       <h1>Hi, I'm <span class="highlight">Ranjithkumar V</span></h1>
       <p class="subtitle">Also known as <strong>RK Developer</strong> — Software Developer, Web App Creator & Game Builder from Tamil Nadu.</p>
@@ -65,8 +73,13 @@
       <h2>Featured Project</h2>
       <div class="grid">
         <div class="card">
-          <span class="tag">Hugging Face • PWA</span>
-          <h3>RK Math AI</h3>
+          <div class="card-header">
+            <img src="logo.jpg" alt="RK Math AI Logo" class="project-logo" />
+            <div>
+              <span class="tag">Hugging Face • PWA</span>
+              <h3>RK Math AI</h3>
+            </div>
+          </div>
           <p>A fast, offline-ready scientific calculator and step-by-step math solver built for mobile and desktop. Handles arithmetic, algebra, trigonometry, calculus, and quadratic roots with clear PEMDAS/BODMAS breakdowns and instant fraction-to-decimal switching.</p>
           <a href="https://huggingface.co/spaces/rkthedeveloper/rk-math-ai" target="_blank" class="card-link">Open on Hugging Face →</a>
         </div>

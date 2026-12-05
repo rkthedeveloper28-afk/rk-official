@@ -12,10 +12,7 @@
 <body>
   <header>
     <nav class="navbar">
-      <div class="logo">
-        <img src="logo.jpg" alt="RK Symbol" class="nav-symbol" />
-        <span>RK Official</span>
-      </div>
+      <div class="logo">RK Official</div>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -27,9 +24,13 @@
   </header>
 
   <main>
+    <!-- Hero Section: Circular Profile Pic + Name Side-by-Side -->
     <section class="hero">
       <span class="badge">BE Computer Science & Engineering</span>
-      <h1>Hi, I'm <span class="highlight">Ranjithkumar V</span></h1>
+      <div class="profile-row">
+        <img src="logo.jpg" alt="Ranjithkumar V" class="profile-pic" />
+        <h1>Hi, I'm <span class="highlight">Ranjithkumar V</span></h1>
+      </div>
       <p class="subtitle">Also known as <strong>RK Developer</strong> — Software Developer, Web App Creator & Game Builder from Tamil Nadu.</p>
       <div class="hero-buttons">
         <a href="#projects" class="btn-primary">Explore My Work</a>
@@ -37,6 +38,7 @@
       </div>
     </section>
 
+    <!-- About Section -->
     <section id="about" class="section">
       <h2>About Me</h2>
       <div class="about-box">
@@ -45,6 +47,7 @@
       </div>
     </section>
 
+    <!-- Skills Section -->
     <section id="skills" class="section">
       <h2>Technical Skills</h2>
       <div class="skills-grid">
@@ -63,23 +66,20 @@
       </div>
     </section>
 
+    <!-- Featured Project Section -->
     <section id="projects" class="section">
       <h2>Featured Project</h2>
       <div class="grid">
         <div class="card">
-          <div class="card-header">
-            <img src="logo.jpg" alt="RK Math AI Logo" class="project-logo" />
-            <div>
-              <span class="tag">Hugging Face • PWA</span>
-              <h3>RK Math AI</h3>
-            </div>
-          </div>
+          <span class="tag">Hugging Face • PWA</span>
+          <h3>RK Math AI</h3>
           <p>A fast, offline-ready scientific calculator and step-by-step math solver built for mobile and desktop. Handles arithmetic, algebra, trigonometry, calculus, and quadratic roots with clear PEMDAS/BODMAS breakdowns and instant fraction-to-decimal switching.</p>
           <a href="https://huggingface.co/spaces/rkthedeveloper/rk-math-ai" target="_blank" class="card-link">Open on Hugging Face →</a>
         </div>
       </div>
     </section>
 
+    <!-- Contact Section -->
     <section id="contact" class="section">
       <h2>Connect With Me</h2>
       <p>Interested in collaborating on software, web apps, or game development?</p>
